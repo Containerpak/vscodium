@@ -4,7 +4,7 @@
   "name": "VSCodium",
   "description": "Edit code with a community build of VS Code.",
   "version": "1.135.06055",
-  "image": "ghcr.io/containerpak/vscodium@sha256:5ced6cc16ee35b695388680adcdb2f2e06fad7b6eb6851185a7a4b59c9299577",
+  "image": "ghcr.io/containerpak/vscodium@sha256:7917ab12ac419bcec6efd3184f0c9248d794f76a794b7a5387935095d14a1fba",
   "binaries": [
     "/usr/bin/codium"
   ],
